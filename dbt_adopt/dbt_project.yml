@@ -1,0 +1,9 @@
+name: adopt
+version: '1.0'
+config-version: 2
+profile: adopt
+model-paths: ["models"]
+test-paths: ["tests"]
+models:
+  adopt:
+    +materialized: table

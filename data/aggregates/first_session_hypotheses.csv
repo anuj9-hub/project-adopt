@@ -1,0 +1,5 @@
+hypothesis,exposed,users,returned
+H01 speed among completers,False,262,31.0
+H01 speed among completers,True,1968,136.0
+H02 first-session failures among first-day starters,False,2305,102.0
+H02 first-session failures among first-day starters,True,963,83.0

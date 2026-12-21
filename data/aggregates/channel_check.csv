@@ -1,0 +1,9 @@
+platform,channel,eligible_24h,wins,eligible_d7,d7
+ANDROID,(direct),1445,623,1350,30.0
+IOS,(direct),1390,742,1313,72.0
+ANDROID,google-play,1316,982,1234,92.0
+ANDROID,Unknown,34,8,33,1.0
+ANDROID,google,16,12,16,3.0
+ANDROID,invite_a_friend,14,5,14,0.0
+ANDROID,firebase,2,2,2,1.0
+ANDROID,Google,1,0,1,0.0

@@ -1,0 +1,10 @@
+adopt:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('ADOPT_DB') }}"
+      threads: 2
+      settings:
+        TimeZone: UTC
+        threads: 2

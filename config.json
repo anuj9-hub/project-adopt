@@ -1,0 +1,19 @@
+{
+  "archive_url": "https://www.kaggle.com/api/v1/datasets/download/blacksnail3508/floodit-events?datasetVersionNumber=2",
+  "cache_url": "https://raw.githubusercontent.com/VuHongVi/flood-it-game-analytics/c0bc8ffa26ec88dbd79a61f19eaaf1a78831ac8c/data/cache/",
+  "hashes": {
+    "floodit_events_slim_part1.parquet": "ca4c9369539e56d868f98006103dc80f5c277d4c3bb85c6e958ec28cbc619172",
+    "floodit_events_slim_part2.parquet": "1293022e25db486db9e2619235f02159ea689611b0f2a9db82a7a4c89c5affb8",
+    "floodit_events_slim_part3.parquet": "7fd8c1e2b5e9d3da65387ee39b013a1550ddef53c1e78dbe923e58a3a4b68203",
+    "floodit_events_slim_part4.parquet": "4daefd59037b874fbe8049950295b6d3857c767082364c67c2cf1afd11ea3fa9",
+    "floodit_events_slim_part5.parquet": "39f8b1d719a7e9d93e948070408ec58c2ceac93a3ad37f4d9bd671cb4baeddd8",
+    "floodit_events_slim_part6.parquet": "d6cca432e6d77cccaa8d2b7466ff569c43105b7db4fc0d6e0281cdb2b5362bde",
+    "floodit_events_slim_part7.parquet": "bbe4a1f3be10271ee48c5db7ecb98c974e2133c15ea1c83a538bb0aa382edf16",
+    "00_table_inventory.csv": "0dbac97eac7cf2f4f8fa8221b0cafd33bbd631a8db97c4ee2c1a887770f652dc",
+    "01_event_counts.csv": "c6f7f5e501d66075c55b8f1b975251636bcba6b99619758f449988e2882d91dc",
+    "02_event_param_keys.csv": "5b89f3132051f46fe9046141bab8d96e1397c756bdab1db25f500f3535dca05f",
+    "10_users.csv": "54eadfc0f0a2251bc8ad6efe73f7ceb40a6129c20a4b4f2b2d2fb5d846871624",
+    "first_open_versions.csv": "4b5a2da40d930371aac400fd05dce3dbb50ef1dcf7ccfb9230bde35d6cd062ae"
+  },
+  "release_url": "https://raw.githubusercontent.com/molinazhang/floodit-retention/ffb9c584f4885952cc29f60e3366c9340e5329ee/data/results/25_user_level.csv"
+}

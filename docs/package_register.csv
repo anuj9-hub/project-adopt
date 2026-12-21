@@ -1,0 +1,21 @@
+package,pinned_release,publisher_license_metadata,requires_python,source
+duckdb,1.4.4,MIT License,>=3.9.0,https://pypi.org/project/duckdb/1.4.4/
+dbt-core,1.10.15,Apache Software License,>=3.9,https://pypi.org/project/dbt-core/1.10.15/
+dbt-duckdb,1.10.0,Apache Software License,>=3.9,https://pypi.org/project/dbt-duckdb/1.10.0/
+pyarrow,26.0.1,Apache-2.0,>=3.11,https://pypi.org/project/pyarrow/26.0.1/
+streamlit,1.68.0,Apache-2.0,>=3.11,https://pypi.org/project/streamlit/1.68.0/
+notebook,7.6.6,BSD License,>=3.10,https://pypi.org/project/notebook/7.6.6/
+ipykernel,7.4.0,BSD-3-Clause,>=3.11,https://pypi.org/project/ipykernel/7.4.0/
+nbformat,5.11.1,BSD License,>=3.10,https://pypi.org/project/nbformat/5.11.1/
+nbconvert,7.17.2,BSD License,>=3.9,https://pypi.org/project/nbconvert/7.17.2/
+nbclient,0.11.0,BSD License,>=3.10.0,https://pypi.org/project/nbclient/0.11.0/
+pytest,9.2.0,MIT,>=3.10,https://pypi.org/project/pytest/9.2.0/
+scipy,1.17.0,BSD License,>=3.11,https://pypi.org/project/scipy/1.17.0/
+pandas,2.2.3,BSD License,>=3.9,https://pypi.org/project/pandas/2.2.3/
+plotly,7.2.0,MIT,>=3.10,https://pypi.org/project/plotly/7.2.0/
+google-cloud-bigquery,3.47.1,Apache 2.0,>=3.11,https://pypi.org/project/google-cloud-bigquery/3.47.1/
+xlsxwriter,3.2.9,BSD License,>=3.8,https://pypi.org/project/xlsxwriter/3.2.9/
+statsmodels,0.15.0,BSD-3-Clause,>=3.10,https://pypi.org/project/statsmodels/0.15.0/
+ruff,0.17.6,MIT,>=3.7,https://pypi.org/project/ruff/0.17.6/
+sqlfluff,4.6.0,MIT License,>=3.10,https://pypi.org/project/sqlfluff/4.6.0/
+matplotlib,3.10.8,Python Software Foundation License,>=3.10,https://pypi.org/project/matplotlib/3.10.8/

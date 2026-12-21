@@ -1,0 +1,15 @@
+// Create each measure separately using Modeling > New measure.
+Eligible first opens = CALCULATE(SUM(mart_funnel[opened]), mart_funnel[hours] = 24)
+Game starters = CALCULATE(SUM(mart_funnel[started]), mart_funnel[hours] = 24)
+First-day winners = CALCULATE(SUM(mart_funnel[won]), mart_funnel[hours] = 24)
+Replay starters = CALCULATE(SUM(mart_funnel[repeated]), mart_funnel[hours] = 24)
+Activation rate = DIVIDE([First-day winners], [Eligible first opens])
+Start to win loss = [Game starters] - [First-day winners]
+D7 eligible = CALCULATE(SUM(mart_retention[eligible]), mart_retention[day_n] = 7)
+D7 players = CALCULATE(SUM(mart_retention[returned]), mart_retention[day_n] = 7)
+D7 gameplay rate = DIVIDE([D7 players], [D7 eligible])
+Checkpoint return rate = IF(HASONEVALUE(mart_retention[day_n]), DIVIDE(SUM(mart_retention[returned]), SUM(mart_retention[eligible])))
+Level gap rate = DIVIDE(SUM(mart_friction[no_win]), SUM(mart_friction[starters]))
+Quickplay trial rate = DIVIDE(SUM(mart_features[tried_quickplay]), SUM(mart_features[eligible]))
+Release activation = DIVIDE(SUM(mart_release[won]), SUM(mart_release[users]))
+Weekly winners = IF(HASONEVALUE(mart_weekly[week]), SUM(mart_weekly[winners]))

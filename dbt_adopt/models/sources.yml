@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: bronze
+    schema: main
+    tables:
+      - name: raw_events
+        description: Five fields per original published event. Duplicate signatures are retained here.
+      - name: raw_users
+        description: User-level metadata from an independently published query of the same BigQuery tables.
+      - name: raw_versions
+        description: Source metadata at first open from the third published extraction, matched by original pseudonymous identifier.

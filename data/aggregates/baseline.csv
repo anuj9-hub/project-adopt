@@ -1,0 +1,2 @@
+events,users,event_types,first_utc,last_utc,utc_dates,all_openers,full_day_openers,eligible_24h,missing_ids,missing_times,first_touch_after_event,duplicate_like_rows,missing_first_sessions,version_keys,inferred_visits,openers_with_prior_event
+5700000,15175,37,2018-06-12 07:00:10.908005+00:00,2018-10-04 07:01:23.482000+00:00,115,4319,4292,4218,0,0,34128,207.0,0,3998,88208,3518

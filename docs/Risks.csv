@@ -1,0 +1,9 @@
+risk,signal,consequence,owner,control
+Partial timestamp endpoints,115 UTC dates but 114 property tables,Inflated recent losses,Analytics,Exclude partial UTC boundary days and horizon-ineligible players
+Event ordering,Gameplay before recorded first open,Incorrect interpretation of onboarding,Engineering,Attempt IDs and clean-anchor sensitivity
+Sampling,Every source daily table contains 50000 rows,Unobserved steps inside otherwise valid journeys,Analytics,Reconcile counts and test on current complete telemetry
+Channel composition,Google Play channel appears on Android,Confounded acquisition decisions,Growth,Compare within platform and week before allocation
+Historical sample,2018 data,Obsolete product design assumptions,Product,Re-measure on current supported versions
+Release metadata,Some current analysis users have unknown version,Biased release comparison,Engineering,Report coverage per cohort and abstain in small cells
+Selection,More engaged players can both win and return,Inflated intervention promise,Product,Randomize optional guidance
+Privacy,Public mirrors contain pseudonymous rows,Unnecessary redistribution,Data owner,Release aggregates only and link acquisition scripts

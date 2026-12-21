@@ -1,0 +1,4 @@
+// Create one table per formula. Every cohort week, platform and source originates in the funnel.
+DimWeek = DISTINCT(SELECTCOLUMNS(mart_funnel, "Week", mart_funnel[cohort_week]))
+DimPlatform = DISTINCT(SELECTCOLUMNS(mart_funnel, "Platform", mart_funnel[platform]))
+DimChannel = DISTINCT(SELECTCOLUMNS(mart_funnel, "Channel", mart_funnel[channel]))

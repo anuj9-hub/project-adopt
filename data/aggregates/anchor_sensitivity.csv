@@ -1,0 +1,7 @@
+anchor_quality,activated,users,eligible_d7,returned_d7
+Earlier play over 24 hours before,False,4,4.0,0.0
+Earlier play over 24 hours before,True,7,7.0,4.0
+Earlier play within 24 hours,False,655,616.0,15.0
+Earlier play within 24 hours,True,1175,1113.0,84.0
+No earlier recorded play,False,1185,1113.0,17.0
+No earlier recorded play,True,1192,1110.0,79.0

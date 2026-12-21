@@ -1,0 +1,6 @@
+id,finding,proposal,eligible_historical_reach,impact_to_test,effort_assumption,priority,owner,dependency,acceptance,validation
+I0,F3,Add attempt ID and first-play ordering QA,4218,Trust start and outcome pairing,1 sprint,P0,Analytics engineering,Current build access,Start and terminal events pair by unique attempt and ordered timestamp,A/A telemetry review
+I1,F1,Test an optional example move at first game start,3472,Increase first-day wins,1 sprint,P1,Onboarding PM,I0 and current baseline,Stable randomization and dismissible guide,E1 intent-to-treat
+I2,F4,Observe ordinary level 1 and test a goal preview,1591,More same-level completions,1 sprint,P2,Game designer,I0 and usability sessions,Consistent level and attempt attribution,E2 normal-mode starters
+I3,F2,Test an optional resume tile for first-day winners,2374,More observed D7 gameplay,2 sprints,P3,Retention PM,I0 and rollout capacity,No forced notifications or extra steps,E3 intent-to-treat
+I4,F5,Audit channel and release mix before budget changes,4218,Comparable within-platform cohorts,3 analyst days,P1,Growth analyst,Source metadata,Within-week and platform counts reviewed,Matched channel and version tables

@@ -1,0 +1,8 @@
+finding,type,hypothesis,source_ids,calculation,population_and_magnitude,alternative,decision,experiment,page,slide
+F1,Calculated ordered funnel,H03,"S4,S5",dbt_adopt/models/int_funnel.sql and rollup_funnel.csv,4218 openers; 3472 start; 2374 win; 2119 start again,Event sampling or missing start and terminal events,I0 then I1,E1,Activation,4
+F2,Statistical association,H06,"S4,S5",src/adopt/statistics.py and statistics.csv,167/2230 vs 32/1733 D7; +5.64 pp,Intent and exposure opportunity,I1 and I3,E1 and E3,Retention,5
+F3,Measurement sensitivity,H06,S4,sql/analysis/anchor_sensitivity.sql and event_order_quality.sql,1841 of 4218 have prior recorded play; 130 win without qualifying sequence,Obfuscation; recorded open is imperfect,I0,A/A,Journeys,6
+F4,Level-level association,"H03,H08",S4,dbt_adopt/models/mart_friction.sql and rollup_levels.csv,856 of 1591 level-1 starters without observed same-level win,Unrecorded wins and intentional exits,I2,E2,Friction,7
+F5,Confounding audit,"H04,H05","S4,S5,S6",channel_check.csv and release_check.csv,Android Google Play 982/1316 won vs direct 623/1445,"Channel intent, cohort and version mix",I4,Measurement only,Acquisition,8
+F6,Conditional diagnostic,"H01,H02",S4,sql/analysis/first_session_hypotheses.sql,6.91% D7 fast winners vs 11.83% later winners; repeated fails also associate positively,Persistence and opportunity to play,Do not ease all levels based on failure count,E2 conditional,Friction,7
+F7,Feature association,H07,S4,statistics.csv and mart_features.csv,D7 144/2352 vs 55/1611 for early quickplay users,Self-selection into game mode,Measure feature impressions,Future test,Features,8

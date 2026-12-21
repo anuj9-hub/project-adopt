@@ -1,0 +1,7 @@
+exception,evidence,affected_measure,treatment,remaining_validation
+Partial UTC days,115 UTC days touch 114 source tables,Entry eligibility and all retention windows,Exclude incomplete boundary dates,Confirm current property timezone
+First open after observed play,1841 of 4218 eligible users,New-user interpretation,Repeat the D7 contrast after excluding earlier gameplay,Validate SDK timestamps on current builds
+Unordered completion,130 users with any win but no ordered win,First-day activation,Report ordered and any-win sensitivity,Instrument attempt pairing
+Indistinguishable raw signatures,207 surplus rows in raw projection,Ordered event counts,Retain raw counts and collapse identical gameplay signatures,Inspect full event IDs if available
+Future first touch,34128 event rows,Acquisition anchor,Use observed first_open,Audit cross-device identity and timestamp semantics
+Missing version,Selected export coverage,Release effects,Retain Unknown and compare overlapping weeks,Request rollout calendar and version telemetry

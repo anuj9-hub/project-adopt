@@ -1,0 +1,5 @@
+segment,users,eligible,returned,d7
+Completed a game,2374,2230,167,0.07488789237668161
+Started without completion,861,812,8,0.009852216748768473
+No observed start,745,694,14,0.020172910662824207
+Repeated failure without completion,238,227,10,0.04405286343612335

@@ -1,0 +1,18 @@
+version: 2
+models:
+  - name: fact_adoption
+    description: One first-open player with all 24 hours of observation, including ordered first play and completion.
+    columns:
+      - name: user_id
+        data_tests: [unique, not_null]
+      - name: segment
+        data_tests: [not_null]
+  - name: int_cohort
+    description: One earliest first_open per player anchored on a full UTC day.
+    columns:
+      - name: user_id
+        data_tests: [unique, not_null]
+  - name: fact_retention
+    description: One player per eligible UTC calendar-day checkpoint with a gameplay return flag.
+  - name: mart_friction
+    description: One cohort, platform and normal-mode level. A player can reach more than one level.

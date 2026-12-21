@@ -1,0 +1,10 @@
+id,requirement,artifact,verification
+B1,Choose the first product decision,deliverables/Executive_Memo.pdf,Evidence F1 to F3
+B2,Separate acquisition from product explanations,docs/Engagement.md and channel_check.csv,Platform-by-source overlap inspected
+D1,"Real, reproducible source",config.json and src/adopt/inputs.py,Per-input SHA256; same-source reconciliation
+D2,Stable user-level KPI grain,dbt_adopt/models and docs/KPI_Dictionary.csv,dbt uniqueness and ordered funnel tests
+A1,Ordered journey and friction diagnosis,notebooks/02_journeys_and_activation.ipynb,"24h stage counts, level ranks and ordering sensitivity"
+A2,Censor-aware retention and inference,notebooks/05_statistical_validation.ipynb,"Exact D7 eligibility, effect sizes and intervals"
+I1,Interventions and feasibility,docs/Experiments_and_roadmap.md,"Power, duration, ownership and guardrails"
+V1,Reproducible BI and decision support,app/streamlit_app.py and dashboards/power_bi/README.md,AppTest and aggregate SQL controls; native desktop acceptance pending
+H1,Case study,portfolio/index.html,Claims reference evidence register

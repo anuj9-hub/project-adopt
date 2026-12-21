@@ -1,0 +1,36 @@
+name: Validate ADOPT
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  local-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DBT_SEND_ANONYMOUS_USAGE_STATS: "false"
+      OPENBLAS_NUM_THREADS: "1"
+      MPLBACKEND: Agg
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: conda-incubator/setup-miniconda@v3
+        with:
+          auto-activate-base: true
+      - name: Install pinned environment
+        run: |
+          conda create -y -n adopt --file locks/conda-linux-64.txt
+          conda run -n adopt python -m pip install -r locks/pip-linux-64.txt
+          conda run -n adopt python -m pip install --no-deps -e .
+      - name: Validate code, fixture, application and notebooks
+        run: |
+          conda activate adopt
+          ruff format --check src app scripts tests docs/experiments_build.py
+          ruff check src app scripts tests docs/experiments_build.py
+          for file in sql/analysis/*.sql; do sqlfluff parse --dialect duckdb "$file" >/dev/null; done
+          python -m pytest -q
+          python -m ipykernel install --user --name adopt --display-name "Python (ADOPT)"
+          mkdir -p /tmp/adopt-notebooks
+          for file in notebooks/*.ipynb; do jupyter nbconvert --to notebook --execute "$file" --output-dir /tmp/adopt-notebooks --ExecutePreprocessor.timeout=180; done
+          test -s portfolio/index.html

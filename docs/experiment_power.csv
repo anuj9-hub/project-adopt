@@ -1,0 +1,4 @@
+id,primary_metric,historical_proxy,mde_absolute,family_alpha,test_alpha,power,per_arm,total,assumed_eligible_per_day,minimum_days,followup_days
+E1,24h ordered first win per assigned first-open player,0.5628259838786155,0.05,0.05,0.016666666666666666,0.8,2028,4056,150,29,1
+E2,Same-level win in first day per assigned normal level-1 starter,0.4619736015084852,0.06,0.05,0.016666666666666666,0.8,1452,2904,70,43,1
+E3,D7 gameplay per assigned first-day winner,0.0748878923766816,0.02,0.05,0.016666666666666666,0.8,4053,8106,80,109,7
